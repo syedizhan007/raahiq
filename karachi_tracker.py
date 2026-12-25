@@ -19,7 +19,7 @@ def match(key,stop):
     code='EV-03' if code=='EV-3' else code.replace('R-','R')
     direction='1' if code in ('R8','R11','R13') else '0'
     ids=[sid for r in directory() if (r['code'],r['dir'])==(code,direction)
-         for sid,name in r['stops'] if name.strip().casefold()==stop.strip().casefold()]
+         for sid,name,*_ in r['stops'] if name.strip().casefold()==stop.strip().casefold()]
     if len(ids)==1:
         return urlencode(dict(code=code,dir=direction,id=ids[0]))
 

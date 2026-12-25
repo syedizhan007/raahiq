@@ -1,3 +1,25 @@
+// Match GPS to the closest section of the ordered stop sequence.
+// Offset interpolation is only an estimate, especially on curved roads.
+function progress(stops,lat,lon,target){
+ let best=null
+ for(let i=0;i<stops.length-1;i++){
+  const a=stops[i],b=stops[i+1]
+  const dx=(b.lng-a.lng)*101000,dy=(b.lat-a.lat)*111000
+  const x=(lon-a.lng)*101000,y=(lat-a.lat)*111000
+  const len=dx*dx+dy*dy
+  if(!Number.isFinite(len)||len<1||len>5000**2)continue
+  const t=Math.max(0,Math.min(1,(x*dx+y*dy)/len))
+  const gap=Math.hypot(x-dx*t,y-dy*t)
+  if(gap>350||(best&&gap>=best.gap))continue
+  const offsets=[a,b,stops[target]].map(s=>s.arrival_offset==null||String(s.arrival_offset).trim()===''?NaN:Number(s.arrival_offset))
+  const [start,end,goal]=offsets
+  const remaining=goal-start-(end-start)*t
+  const position=i+t-target
+  const eta=position<0&&end>=start&&remaining>0&&remaining<10800?Math.max(1,Math.round(remaining/60)):null
+  best={gap,position,eta}
+ }
+ return best
+}
 const routes=require('../routes.json')
 function processFeed(d,code,dir,id,now){
  const checked=Date.parse(d.checkedAt)
@@ -16,9 +38,10 @@ function processFeed(d,code,dir,id,now){
   const distances=stops.map(s=>Math.hypot((s.lat-lat)*111000,(s.lng-lon)*101000))
   const gap=Math.min(...distances),i=distances.indexOf(gap)
   if(i<0||gap>1800)continue
-  const remaining=Number(stops[target].arrival_offset)-Number(stops[i].arrival_offset)
-  const eta=i<target&&gap<650&&remaining>0&&remaining<10800&&stops[i].arrival_offset!==''?Math.round(remaining/60):null
-  buses.push({lat,lon,near:stops[i].stopName,eta,position:i-target,seen:b.lastSeenAt})
+  const match=progress(stops,lat,lon,target)
+  if(!match&&gap>160)continue
+  const position=match?.position??(i-target)
+  buses.push({lat,lon,near:stops[i].stopName,eta:match?.eta??null,position,seen:b.lastSeenAt})
  }
  buses.sort((a,b)=>(a.position>0)-(b.position>0)||Math.abs(a.position)-Math.abs(b.position))
  const times=d.arrivals.filter(a=>a.displayRouteCode===code&&String(a.direction)===dir)
