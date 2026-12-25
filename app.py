@@ -5,6 +5,11 @@ from zoneinfo import ZoneInfo
 import streamlit as st
 import budget_engine as be
 import live_bus
+import karachi_tracker as tracker
+
+@st.cache_data(ttl=20,show_spinner=False)
+def public_feed(params):
+    return tracker.query(params)
 
 @st.cache_data(ttl=15, show_spinner=False)
 def feed():
@@ -25,7 +30,25 @@ def status(k,i,stops):
         st.write(f"Aakhri stop **{stops[bus['last_seq']-1]}** · {now-bus['timestamp']} sec pehle")
         st.link_button("Bus ki location dekhein",f"https://maps.google.com/?q={bus['lat']},{bus['lon']}")
     else:
-        st.caption('Bus kab aayegi? Abhi live time maloom nahi.')
+        params=tracker.match(k,stops[i-1])
+        try:
+            update=public_feed(params) if params else None
+            if update and abs(time.time()-update['checked']/1000)>90:
+                update=None
+        except Exception:
+            update=None
+        nearby=next((x for x in update['buses'] if x['position']<=0),None) if update else None
+        if nearby:
+            st.success(f"GPS report · {nearby['near']} ke qareeb")
+            if nearby['eta'] is not None:
+                st.write(f"GPS aur timetable ka andaza · {nearby['eta']} min")
+            st.link_button("Location dekhein",f"https://maps.google.com/?q={nearby['lat']},{nearby['lon']}")
+        else:
+            st.caption('Bus kab aayegi? Abhi live time maloom nahi.')
+            if update and update.get('scheduled'):
+                st.caption(f"Timetable · {update['scheduled']} PKT (live ETA nahi)")
+        if params:
+            st.caption('Source · Bus Kahan Hai')
     try:
         seen=live_bus.sightings(k,i)
         if seen:
@@ -91,6 +114,7 @@ def simple():
                             except Exception:
                                 st.error('Report save nahi hui.')
             st.caption('Charhne se pehle kiraya aur road ki side confirm karein.')
+    st.link_button('Bus number se GPS check karein',tracker.BASE,width='stretch')
     if st.button('Mazeed options · Budget, maps aur traffic',type='tertiary'):
         st.session_state.advanced=True
         st.rerun()

@@ -1,5 +1,5 @@
 # Karachi live arrivals
-The first screen uses app.py. More options opens advanced.py. The search follows the listed direction, using direct trips or one change. Static GTFS times are blank. No built-in Karachi operator feed was verified. Neither schedules nor simulated positions are used.
+The first screen uses app.py. More options opens advanced.py. The search follows the listed direction, using direct trips or one change. Static GTFS times are blank. The public tracker uses a third-party feed. No direct operator contract was verified. Neither schedules nor simulated positions are used.
 
 ## Reports
 A rider can report a bus at the selected boarding stop. Reports are unverified. Only the newest observation at that stop or earlier on the same source variant appears for five minutes. Observations never generate countdowns. The screen polls every 20 seconds. Storage uses FARE_DATABASE_URL (PostgreSQL) or local pending.sqlite3. SQLite data may disappear on Cloud restarts. Reports contain only route key, stop sequence and server time. No identity or rider GPS is collected. This pilot has no independent verification or abuse protection.
@@ -11,3 +11,6 @@ Set BUS_FEED_URL in Streamlit secrets to a trusted HTTPS JSON endpoint. Optional
 - timestamp is the vehicle observation time and arrival is predicted arrival at stop_seq. Use integer Unix seconds UTC.
 - lat and lon are GPS numbers in decimal degrees.
 The endpoint must map vehicle trips to the exact local sequence. This is a JSON contract, not direct GTFS-RT protobuf support. Refresh cache is 15 seconds. Predictions expire at 90 seconds of observation age, with a maximum two-hour horizon. Device clock is not used. Invalid or absent feeds leave the time unknown.
+
+## Public tracker
+https://raahiq-karachi-live.vercel.app/ is separately deployed from tracker/ on Vercel. Routes and stop IDs come from https://bus-kahan-hai.vercel.app/api/transit (Bus Kahan Hai, fetched 2026-12-25). The server requests a selected stop and direction, excludes retained routes and requires a matching live vehicle ID with recent lastSeenAt. That time records upstream detection, not an independently authenticated GPS sensor time. Only a matching near-route vehicle is returned. Estimate = difference between timetable offsets at nearest and selected stops, only when within 650 metres of a listed stop upstream. Actual travel time can vary. Scheduled times are displayed separately. No fallback simulation. External uptime, coverage, reuse terms and live vehicle availability depend on the provider. Run node tracker/test.cjs for fixtures. Streamlit uses exact SMTA stop-name matches with manually mapped direction only.

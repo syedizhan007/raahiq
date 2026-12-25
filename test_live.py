@@ -16,3 +16,9 @@ class Live(TestCase):
         self.assertEqual(arrival([bus,dict(bus,arrival=340)],'R',4,200),bus)
         for override in [dict(timestamp=100),dict(timestamp=210),dict(arrival=180),dict(lat=0),dict(last_seq=6),dict(stop_seq=1),dict(record_id='X')]:
             self.assertIsNone(arrival([dict(bus,**override)],'R',4,200))
+
+    def test_mapping(self):
+        from karachi_tracker import match
+        self.assertEqual(match('SMTA_R-2','NIPA'),'code=R2&dir=0&id=12012')
+        self.assertIsNone(match('SMTA_R-2','Johar'))
+        self.assertIsNone(match('RQ_R-2','Nipa'))

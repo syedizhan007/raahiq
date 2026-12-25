@@ -1,0 +1,53 @@
+<!doctype html><html lang="ur-Latn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RaahiQ • Karachi bus tracker</title>
+<style>
+*{box-sizing:border-box}body{background:#eef4f1;color:#133932;margin:0;font:16px system-ui}main{margin:auto;max-width:560px;padding:30px 17px}header,nav{display:flex;align-items:center;justify-content:space-between}header{font-weight:850;font-size:23px;letter-spacing:-1px}small,label,footer{font-size:13px;color:#496660;letter-spacing:0}h1{font-size:clamp(29px,7vw,40px);letter-spacing:-1.6px;margin:30px 0 16px}section{background:white;border:1px solid #dae5df;border-radius:22px;padding:20px;margin-bottom:14px;box-shadow:0 4px 14px #0d443807}label{font-weight:650;display:block}select,button{display:block;width:100%;padding:13px;border-radius:12px;border:1px solid #ceded9;background:#fff;color:inherit;font:inherit;margin:6px 0 14px}button{background:#006951;color:white;border:0;font-weight:700;cursor:pointer;margin-bottom:0}button:disabled{opacity:.6}b{background:#caff8d;color:#124632;padding:6px 13px;border-radius:9px}h2{font-size:21px;letter-spacing:-.6px}p{line-height:1.5}footer{line-height:1.6;padding:6px}a{color:#00664c}#map{height:235px;width:100%;border:0;border-radius:14px}#line{color:#d9f7e9;background:#103e35;padding:14px;border-radius:12px}summary{cursor:pointer;font-weight:600}details{margin:15px 0}#status{font-weight:600}
+</style>
+<main><header>RaahiQ <small>KARACHI　/　BUS TRACKER</small></header>
+<h1>Bus kahan hai?</h1>
+<section><label for="route">Bus aur uski direction</label><select id="route"></select>
+<label for="stop">Aap kis stop par hain?</label><select id="stop"></select>
+<button id="check">Abhi check karein</button></section>
+<section><nav><b id="badge"></b><small id="stamp"></small></nav>
+<h2 id="at"></h2><div aria-live="polite"><p id="status"></p><p id="line" hidden></p></div>
+<iframe title="Bus GPS map" id="map" hidden loading="lazy" referrerpolicy="no-referrer"></iframe>
+<details><summary>Raaste ke stops</summary><ol id="list"></ol></details></section>
+<footer>Data · <a href="https://bus-kahan-hai.vercel.app/">Bus Kahan Hai</a> · Har 30 sec mein check hota hai. GPS ki taazgi source ki report par hai. Waqt ka andaza qareebi stop aur timetable se hai, traffic se badal sakta hai.</footer>
+</main><script>
+const el=id=>document.getElementById(id),route=el('route'),stop=el('stop'),put=(id,t)=>el(id).textContent=t
+let routes,version=0,timer
+function change(){
+ const r=routes[route.value]
+ stop.replaceChildren(...r.stops.map(([id,name])=>new Option(name,id)))
+ if(r.code==='R2'&&r.dir==='0')stop.value='12012'
+ el('list').replaceChildren(...r.stops.map(s=>{let li=document.createElement('li');li.textContent=s[1];return li}))
+ refresh()
+}
+async function refresh(){
+ const token=++version,r=routes[route.value],id=stop.value
+ clearTimeout(timer)
+ put('badge',r.code);put('at',stop.selectedOptions[0].textContent);put('stamp','');put('status','Bus ki location check ho rahi hai…')
+ el('line').hidden=el('map').hidden=true;el('check').disabled=true
+ try{
+ const res=await fetch('/api/live?'+new URLSearchParams({code:r.code,dir:r.dir,id}),{signal:AbortSignal.timeout(23000)})
+ const d=await res.json()
+ if(token!==version)return
+ if(!res.ok||Math.abs(Date.now()-d.checked)>90000)throw Error()
+ put('stamp','Check · '+new Date(d.checked).toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi'})+' PKT')
+ const b=d.buses.find(x=>x.position<=0)
+ put('status',b?'GPS report · '+b.near+' ke qareeb':d.buses.length?'GPS wali bus aapke stop se aage hai.':'Abhi is taraf bus ka live GPS nahi mil raha.')
+ if(b){
+ const x=b.lon,y=b.lat
+ el('map').src='https://www.openstreetmap.org/export/embed.html?bbox='+[x-.012,y-.009,x+.012,y+.009].join(',')+'&marker='+y+','+x+'&layer=mapnik'
+ el('map').hidden=false
+ }
+ put('line',b?.eta!=null?'Taqreeban '+b.eta+' min · GPS aur timetable ka andaza':b?.position===0?'Aapka stop sab se qareeb hai. Arrival confirm nahi.':d.scheduled?'Timetable · '+d.scheduled+' PKT (live ETA nahi)':'Pohanchne ka waqt maloom nahi.')
+ el('line').hidden=false
+ }catch{if(token===version)put('status','Taaza data nahi mila. Thori dair baad phir check karein.')}
+ finally{if(token===version){el('check').disabled=false;timer=setTimeout(refresh,30000)}}
+}
+fetch('/routes.json').then(r=>r.json()).then(data=>{
+ routes=data;data.forEach((r,i)=>route.add(new Option(r.code+' · '+r.head,i)))
+ route.value=data.findIndex(r=>r.code==='R2'&&r.dir==='0')
+ route.onchange=change;stop.onchange=el('check').onclick=refresh;change()
+}).catch(()=>put('status','Routes load nahi huay. Page dobara kholein.'))
+</script></html>

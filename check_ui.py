@@ -1,3 +1,6 @@
+from unittest.mock import patch
+mock_feed=patch('karachi_tracker.query',return_value=None)
+mock_feed.start()
 from streamlit.testing.v1 import AppTest
 app=AppTest.from_file('app.py',default_timeout=30).run()
 assert not app.exception,[x.message for x in app.exception]
@@ -33,3 +36,4 @@ widget('checkbox','Sirf reviewed').check()
 run()
 assert any('match nahi' in x.value for x in app.info)
 print('Integrated UI passed')
+mock_feed.stop()
