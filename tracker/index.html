@@ -12,10 +12,11 @@ h2{font-size:22px;letter-spacing:-.7px;margin:0}#tag{border-radius:8px;backgroun
 #rail{display:flex;position:relative;margin:20px 0 12px;padding-top:3px}#rail:before{content:'';position:absolute;top:9px;left:16.67%;right:16.67%;height:3px;background:#d6d1f9}#rail div{flex:1;min-width:0;text-align:center;font-size:13px;color:#595e76;overflow-wrap:anywhere}#rail div:before{content:'';display:block;position:relative;margin:auto auto 10px;height:10px;width:10px;border-radius:50%;border:3px solid #b4abea;background:white}#rail .here{color:#4936bb;font-weight:750}#rail .here:before{background:#5542ce;box-shadow:0 0 0 4px #eeeaff;border-color:#5542ce}
 summary{cursor:pointer;font-weight:650;font-size:14px;padding:13px 0;color:#5041bf}details{border-top:1px solid #efedf7}ol{max-height:280px;overflow:auto;padding-left:35px}li{padding:5px}li.here{background:#efedff;font-weight:700}footer{text-align:center}a{color:#5041bf}
 @media(max-width:530px){main{width:calc(100% - 24px);padding-top:12px}.hero{padding:23px 16px 52px}.hero svg{width:42%}.hero p{max-width:54%;font-size:12px}.hero h1{max-width:65%;font-size:24px}section,#search{padding:15px}#search{margin:-22px 7px 12px}#choices button{font-size:13px;padding:9px}h2{font-size:18px}.row{align-items:flex-start}#refresh{min-height:32px}header{margin-bottom:12px}#stamp{font-size:12px}}
+#search input{padding-left:14px}#search label{margin:8px 0 5px}#go{width:100%;background:#5141c3;color:white;margin-top:16px;padding:14px}#swap{float:right;min-height:30px;font-size:13px;color:#4936bb;padding:5px 9px;margin-top:-6px}#journey{line-height:1.7;font-weight:600}#results:empty,#choices:empty,#msg:empty{display:none}#msg{margin-top:9px;color:#934309}#choices{margin-bottom:8px}#results{border:1px solid #ddddea;border-radius:12px}#search{margin-inline:0}
 </style>
 <main>
 <header><strong>Raahi<i>Q</i></strong><span>Karachi &nbsp; / &nbsp; Bus tracker</span></header>
-<div class="hero"><h1>Bus kab aayegi?</h1><p>Apna stop likhein, phir direction chunein.</p>
+<div class="hero"><h1>Kahan jana hai?</h1><p>Dono jagah likhein. Bus hum dhoondenge.</p>
 <svg viewBox="0 0 300 165" aria-hidden="true">
 <circle cx="212" cy="64" r="43" fill="#ffca78"/><path fill="#8278d9" d="M0 130V80h20V61h14v19h8V48h5V37h3v11h6v31h14v-9h26v27h21V55h18v42h25V76h18v12h58V66h17V39h9V24h3v15h7v45h13V58h15v107H0"/>
 <path fill="#b3aaf7" d="M75 60Q76 27 99 27T123 60M69 62h60l6 42h-19V86q-16-30-33 0v18H63Z"/>
@@ -25,10 +26,15 @@ summary{cursor:pointer;font-weight:650;font-size:14px;padding:13px 0;color:#5041
 <path stroke="#fff1ce" stroke-width="4" d="M6 58h126m45-9h19"/><path fill="#92c9ef" d="M166 13h19l-18 23Zm-99 2h12L65 34Z"/>
 <g fill="#1a1e42" stroke="#ff815a" stroke-width="3"><circle cx="36" cy="71" r="15"/><circle cx="168" cy="71" r="15"/></g>
 <g fill="#dad8f8"><circle cx="36" cy="71" r="6"/><circle cx="168" cy="71" r="6"/></g></g></svg></div>
-<section id="search"><label for="stop">Aap kis stop par hain?</label>
-<div id="field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5542ce" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="stop" autocomplete="off" placeholder="Nipa, Liaquatabad, R4…" disabled></div>
-<div id="results"></div><label style="margin-top:14px">Kis taraf jana hai?</label><div id="choices"></div></section>
-<section><nav><div class="row"><b id="tag"></b><h2 id="at">Stops load ho rahe hain…</h2></div><button id="refresh" disabled>↻ Refresh</button></nav>
+<section id="search">
+<button id="swap" aria-label="Dono jagah badlein">⇅ Badlein</button>
+<label for="stop">Kahan se jana hai?</label>
+<input id="stop" type="search" placeholder="Jaise Liaquatabad 10" autocomplete="off" disabled>
+<div id="results"></div>
+<label for="to">Kahan tak jana hai?</label>
+<input id="to" type="search" placeholder="Jaise Tower" autocomplete="off" disabled>
+<button id="go" disabled>Bus dhoondo →</button><div role="status" id="msg"></div></section>
+<section id="answer" hidden><div id="choices"></div><div id="journey"></div><nav><div class="row"><b id="tag"></b><h2 id="at">Stops load ho rahe hain…</h2></div><button id="refresh" disabled>↻ Refresh</button></nav>
 <div aria-live="polite"><div id="state">Check ho raha hai</div><div id="headline"></div><p id="note"></p><div id="times"></div></div>
 <iframe title="Bus ki location" id="map" hidden referrerpolicy="no-referrer"></iframe>
 <div id="rail"></div><details id="details"><summary id="summary">Poora route</summary><ol id="list"></ol></details><small id="stamp"></small></section>
@@ -42,34 +48,73 @@ let all=[],active,serial=0,timer
 function button(text,fn){
  const b=document.createElement('button');b.textContent=text;b.onclick=fn;return b
 }
-function search(){
- const q=norm(input.value), seen=new Set(),out=$('results')
- out.replaceChildren()
- const matches=all.filter(x=>norm(x.name).includes(q)||norm(x.r.code)===q)
- matches.sort((a,b)=>Number(norm(b.name).startsWith(q))-Number(norm(a.name).startsWith(q)))
+const to=$('to'),results=$('results')
+function reset(){
+ clearTimeout(timer);serial++;$('answer').hidden=true;put('msg','');results.replaceChildren()
+ history.replaceState(null,'',location.pathname)
+}
+function search(field){
+ field.after(results);results.replaceChildren()
+ const q=norm(field.value),seen=new Set()
+ if(!q)return
+ const matches=all.filter(x=>norm(x.name).includes(q)).sort((a,b)=>Number(norm(b.name).startsWith(q))-Number(norm(a.name).startsWith(q))||a.name.length-b.name.length)
  for(const x of matches){
   if(seen.has(norm(x.name)))continue
-  seen.add(norm(x.name));out.append(button(x.name+' · '+x.r.code,()=>choose(x)))
-  if(seen.size===40)break
+  seen.add(norm(x.name))
+  results.append(button(x.name,()=>{
+   reset();field.value=x.name
+   if(input.value&&to.value)plan()
+   else (field===input?to:input).focus()
+  }))
+  if(seen.size===25)break
  }
- if(!out.childElementCount)put('results','Stop nahi mila. Naam ka pehla hissa likhein.')
+ if(!seen.size)put('results','Yeh stop nahi mila. Qareebi stop likhein.')
 }
-input.onfocus=()=>{input.select();search()}
-input.oninput=search
-input.onkeydown=e=>{if(e.key==='Enter'||e.key==='ArrowDown'){e.preventDefault();const b=$('results').firstElementChild;if(b)e.key==='Enter'?b.click():b.focus()}if(e.key==='Escape')dismiss()}
-function dismiss(){input.value=active.name;$('results').replaceChildren()}
-document.addEventListener('click',e=>{if(active&&e.target!==input&&!$('results').contains(e.target))dismiss()})
-function choose(x){
- active=x;dismiss()
- const {r,i,name,id}=x
- history.replaceState(null,'','#'+r.code+'-'+id)
- $('choices').replaceChildren()
- for(const y of all.filter(y=>norm(y.name)===norm(name))){
-  const dest=y.r.head.match(/\s+to\s+/i)?y.r.head.split(/\s+to\s+/i).pop().trim():y.r.head.split("-").slice(1).join("-").trim()
-  const b=button(y.r.code+' → '+dest,()=>choose(y))
-  b.setAttribute('aria-pressed',y===x);$('choices').append(b)
+for(const field of [input,to]){
+ field.onfocus=()=>{field.select();search(field)}
+ field.oninput=()=>{reset();search(field)}
+ field.onkeydown=e=>{
+  const b=results.firstElementChild
+  if(e.key==='Enter'){e.preventDefault();if(b)b.click();else plan()}
+  if(e.key==='ArrowDown'&&b){e.preventDefault();b.focus()}
+  if(e.key==='Escape')results.replaceChildren()
  }
- put('tag',r.code);put('at',name);put('summary','Poora route dekhein · '+r.stops.length+' stops')
+}
+document.addEventListener('click',e=>{if(e.target!==input&&e.target!==to&&!results.contains(e.target))results.replaceChildren()})
+$('swap').onclick=()=>{[input.value,to.value]=[to.value,input.value];reset();if(input.value&&to.value)plan()}
+$('go').onclick=()=>plan()
+function plan(preferred){
+ reset()
+ const a=norm(input.value),b=norm(to.value)
+ if(!a||!b)return put('msg','Shuru ki jagah aur manzil dono likhein.')
+ if(a===b)return put('msg','Dono jagah aik hain. Do alag stops chunein.')
+ const starts=all.filter(x=>norm(x.name)===a),ends=all.filter(x=>norm(x.name)===b)
+ if(!starts.length||!ends.length)return put('msg','List se dono stops chunein.')
+ const trips=[]
+ for(const x of starts)for(const y of ends){
+  if(x.r===y.r&&x.i<y.i)trips.push({x,y,len:y.i-x.i})
+ }
+ if(!trips.length){
+  for(const x of starts)for(const y of ends){
+   if(x.r.code===y.r.code)continue
+   for(let i=x.i+1;i<x.r.stops.length;i++){
+    const via=x.r.stops[i][1],j=y.r.stops.findIndex(s=>norm(s[1])===norm(via))
+    if(j>=0&&j<y.i&&![a,b].includes(norm(via)))trips.push({x,y,via,len:i-x.i+y.i-j})
+   }
+  }
+ }
+ if(!trips.length)return put('msg','In stops ke darmiyan seedhi ya ek bus badal kar jaane wali ride nahi mili. Qareebi stop try karein.')
+ trips.sort((u,v)=>u.len-v.len)
+ const trip=trips.find(t=>t.x===preferred)||trips[0]
+ const {x,y,via}=trip
+ active=x
+ const {r,i,name,id}=x
+ $('answer').hidden=false
+ history.replaceState(null,'','#'+r.code+'-'+id+'~'+y.id)
+ $('choices').replaceChildren()
+ const direction=route=>route.head.split(/\s+to\s+|\s*-\s*/i).pop().trim()
+ put('journey',r.code+' · '+direction(r)+' ki taraf — '+name+' se charhein. '+(via?via+' par '+y.r.code+' ('+direction(y.r)+') lein. Bus ki side confirm karein. ':'')+y.name+' par utrein.')
+ put('tag',r.code);put('at',name);put('summary','Pehli bus ke stops · '+r.stops.length)
  $('details').open=false
  for(const k of ['list','rail'])$(k).replaceChildren()
  r.stops.forEach((s,j)=>{
@@ -115,6 +160,9 @@ $('refresh').onclick=refresh
 fetch('/routes.json').then(r=>r.json()).then(routes=>{
  all=routes.flatMap(r=>r.stops.map(([id,name],i)=>({r,id,name,i})))
  input.disabled=false
- choose(all.find(x=>'#'+x.r.code+'-'+x.id===location.hash)||all.find(x=>x.id==='14013'))
+ to.disabled=$('go').disabled=false
+ const [first,last]=location.hash.split('~')
+ const x=all.find(x=>'#'+x.r.code+'-'+x.id===first),y=all.find(y=>y.id===last)
+ if(x){input.value=x.name;if(y){to.value=y.name;plan(x)}}
 }).catch(()=>message('Connection','Stops load nahi huay','Page dobara kholein.'))
 </script></html>
