@@ -20,3 +20,13 @@ const timed={...data,checkedAt:new Date(early).toISOString(),coverage:{freshRout
 assert.deepEqual(parse(timed,'R2','0','2',early).upcoming,[Date.parse('2026-12-25T06:33:32+05:00')])
 timed.routePaths[0].busStopList[0].arrival_offset=''
 assert.deepEqual(parse(timed,'R2','0','2',early).upcoming,[])
+bus.lastSeenAt=new Date(now).toISOString()
+data.coverage.retainedRouteDirections=0
+bus.lat=24.905
+assert.equal(run().buses[0].eta,3)
+bus.lat=24.91
+assert.equal(run().buses[0].eta,null)
+bus.lat=24.9
+bus.lng=67.2
+assert.equal(run().buses.length,0)
+console.log('Midpoint, stop and off-route checks passed')

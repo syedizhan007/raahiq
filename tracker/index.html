@@ -15,6 +15,7 @@ summary{cursor:pointer;font-weight:650;font-size:14px;padding:13px 0;color:#5041
 @media(max-width:530px){main{width:calc(100% - 24px);padding-top:12px}.hero{padding:23px 16px 52px}.hero svg{width:42%}.hero p{max-width:54%;font-size:12px}.hero h1{max-width:65%;font-size:24px}section,#search{padding:15px}#search{margin:-22px 7px 12px}#choices button{font-size:13px;padding:9px}h2{font-size:18px}.row{align-items:flex-start}#refresh{min-height:32px}header{margin-bottom:12px}#stamp{font-size:12px}}
 #search input{padding-left:14px}#search label{margin:8px 0 5px}#go{width:100%;background:#5141c3;color:white;margin-top:16px;padding:14px}#swap{float:right;min-height:30px;font-size:13px;color:#4936bb;padding:5px 9px;margin-top:-6px}#journey{line-height:1.7;font-weight:600}#results:empty,#choices:empty,#msg:empty{display:none}#msg{margin-top:9px;color:#934309}#choices{margin-bottom:8px}#results{border:1px solid #ddddea;border-radius:12px}#search{margin-inline:0}
 #locate{color:#4738ac;background:#efedff;padding:9px 12px;margin:5px 0}#nearby{display:flex;flex-wrap:wrap;gap:6px}#nearby button,#forget{font-size:13px;padding:6px 10px;background:#f2f4fa}#forget{color:#713942;background:none}#gps,#distance,#buslabel{font-size:13px;color:#454970;margin:6px 0}#map{height:295px;isolation:isolate;background:#f5f4fa}#walk{display:inline-block;margin:8px 0;font-weight:600;font-size:14px}.busicon{border:3px solid white;text-align:center;background:#087954;font-size:21px;border-radius:50%;box-shadow:0 2px 8px #0004}.leaflet-tooltip{font:600 12px system-ui;max-width:155px;white-space:normal}.ticket{padding:14px 16px;border-radius:14px;background:#f3f2fc;margin:15px 0}.ticket input{padding:10px;width:100%}.ticket summary{padding:9px 0}.ticket details{border:0}.ticket b{font-size:20px}.ticket small{display:block}.ticket #balance{margin-top:6px;font-size:14px}#journey{margin-bottom:12px}
+#localMap{height:225px;border-radius:14px;margin:12px 0;isolation:isolate}#nearby [aria-pressed=true]{background:#5041bf;color:white}#pin{display:inline-block;font-size:14px;padding:6px 0}#pin[hidden]{display:none}#gps{line-height:1.55}.near-marker{background:#5141c3;border-radius:24px;color:white;text-align:center;border:2px solid white;line-height:24px;font-weight:700}
 </style>
 <main>
 <header><strong>Raahi<i>Q</i></strong><span>Karachi &nbsp; / &nbsp; Bus tracker</span></header>
@@ -34,7 +35,7 @@ summary{cursor:pointer;font-weight:650;font-size:14px;padding:13px 0;color:#5041
 <input id="stop" type="search" placeholder="Jaise Liaquatabad 10" autocomplete="off" disabled>
 <div id="results"></div>
 <button id="locate" disabled>◎ Meri location se stop dhoondo</button><button id="forget" hidden>Location hataein</button>
-<small style="display:block">Location ka hisaab isi device par hoga. Aapka GPS RaahiQ ke server par save nahi hota.</small><div id="gps" role="status"></div><div id="nearby"></div><a id="pin" hidden target="_blank" rel="noopener noreferrer">Qareebi stop map par dekhein ↗</a>
+<small style="display:block">Location ka hisaab isi device par hoga. Map ke liye OpenStreetMap ko ilaqa maloom ho sakta hai. RaahiQ aapka GPS save nahi karta.</small><div id="gps" role="status"></div><div id="nearby"></div><div id="localMap" hidden aria-label="Aap aur teen qareebi stops"></div><a id="pin" hidden target="_blank" rel="noopener noreferrer">Qareebi stop map par dekhein ↗</a>
 <label for="to">Kahan tak jana hai?</label>
 <input id="to" type="search" placeholder="Jaise Tower" autocomplete="off" disabled>
 <button id="go" disabled>Bus dhoondo →</button><div role="status" id="msg"></div></section>
@@ -79,7 +80,7 @@ function search(field){
 }
 for(const field of [input,to]){
  field.onfocus=()=>{field.select();search(field)}
- field.oninput=()=>{if(field===input)$('pin').hidden=true;reset();search(field)}
+ field.oninput=()=>{if(field===input){$('pin').hidden=true;Array.from($('nearby').children).forEach(b=>b.setAttribute('aria-pressed',false))}reset();search(field)}
  field.onkeydown=e=>{
   const b=results.firstElementChild
   if(e.key==='Enter'){e.preventDefault();if(b)b.click();else plan()}
@@ -114,6 +115,11 @@ function plan(preferred){
  trips.sort((u,v)=>u.len-v.len||(locationFix?distance(locationFix,coord(u.x.r.stops[u.x.i]))-distance(locationFix,coord(v.x.r.stops[v.x.i])):0))
  const trip=trips.find(t=>t.x===preferred)||trips[0]
  const {x,y,via}=trip
+ if(locationFix){
+  const exact=coord(x.r.stops[x.i])
+  $('pin').href='https://www.google.com/maps/search/?api=1&query='+exact.join(',')
+  put('pin',x.name+' · is direction ka stop ↗')
+ }
  active=x
  const {r,i,name,id}=x
  $('answer').hidden=false
@@ -131,7 +137,29 @@ function distance(a,b){
  return 12742000*Math.asin(Math.min(1,Math.sqrt(Math.sin(lat)**2+Math.cos(a[0]*rad)*Math.cos(b[0]*rad)*Math.sin(lon)**2)))
 }
 const metres=d=>d>=1000?(d/1000).toFixed(1)+' km':Math.round(d)+' m'
+let localMap
+function removeLocal(){
+ if(localMap)localMap.remove()
+ localMap=null
+ $('localMap').hidden=true
+}
+function preview(point,spots){
+ if(!window.L)return
+ $('localMap').hidden=false
+ localMap=L.map('localMap',{scrollWheelZoom:false}).setView(point,15)
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(localMap)
+ const bounds=[point]
+ L.circleMarker(point,{radius:8,weight:3,color:'white',fillColor:'#1479da',fillOpacity:1}).addTo(localMap).bindTooltip('Aap',{permanent:true,direction:'left'})
+ spots.forEach((x,n)=>{
+  const pos=coord(x.r.stops[x.i])
+  bounds.push(pos)
+  L.marker(pos,{title:x.name,icon:L.divIcon({className:'near-marker',html:String(n+1),iconSize:[28,28]})}).addTo(localMap)
+    .on('click',()=>$('nearby').children[n].click())
+ })
+ localMap.fitBounds(bounds,{padding:[32,32],maxZoom:17})
+}
 function locate(){
+ removeLocal()
  const n=++geoRequest; $('nearby').replaceChildren();$('pin').hidden=true;locationFix=null;reset();if(map){map.remove();map=null}
  put('gps','Location mil rahi hai…')
  const fail=e=>{
@@ -147,26 +175,30 @@ function locate(){
   locationFix=point
   const nearby=$('nearby');nearby.replaceChildren()
   put('gps','Qareebi stops · seedha fasla · GPS ±'+metres(c.accuracy))
-  const names=new Set()
+  const names=new Set(),spots=[]
   for(const x of sorted){
    if(names.has(norm(x.name)))continue
    names.add(norm(x.name))
-   nearby.append(button(x.name+' · '+metres(x.d),()=>{
+   spots.push(x)
+   const rank=spots.length
+   nearby.append(button(rank+'. '+x.name+' · '+metres(x.d),()=>{
     reset();input.value=x.name
+    Array.from(nearby.children).forEach((b,i)=>b.setAttribute('aria-pressed',i===rank-1))
     $('pin').hidden=false
     $('pin').href='https://www.google.com/maps/search/?api=1&query='+coord(x.r.stops[x.i]).join(',')
     put('pin',x.name+' · stop map par dekhein ↗')
-    if(to.value)plan(x);else to.focus()
+    if(to.value)plan(x)
    }))
    if(names.size===3)break
   }
   $('forget').hidden=false
+  preview(point,spots)
   nearby.firstChild.click()
  },fail,{enableHighAccuracy:true,timeout:12000,maximumAge:0})
 }
 $('locate').onclick=locate
 $('forget').onclick=()=>{
- geoRequest++;locationFix=null;$('pin').hidden=true;put('gps','');$('nearby').replaceChildren();$('forget').hidden=true
+ removeLocal();geoRequest++;locationFix=null;$('pin').hidden=true;put('gps','');$('nearby').replaceChildren();$('forget').hidden=true
  input.value='';reset();if(map){map.remove();map=null}input.focus()
 }
 function clearBus(){

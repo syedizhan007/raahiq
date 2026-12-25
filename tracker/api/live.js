@@ -15,7 +15,7 @@ function progress(stops,lat,lon,target){
   const [start,end,goal]=offsets
   const remaining=goal-start-(end-start)*t
   const position=i+t-target
-  const eta=position<0&&end>=start&&remaining>0&&remaining<10800?Math.max(1,Math.round(remaining/60)):null
+  const eta=position<0&&end>=start&&remaining>0&&remaining<10800?Math.max(1,Math.ceil(Math.round(remaining)/60)):null
   best={gap,position,eta}
  }
  return best
