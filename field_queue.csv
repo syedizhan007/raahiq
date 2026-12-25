@@ -1,0 +1,104 @@
+﻿record_id,board_seq,exit_seq,origin,destination,mode_confirmed,boarding_landmark,dropoff_landmark,min_pkr,max_pkr,checked_on,source,status
+SMTA_R-1,1,17,Khokharapar 04,Dockyard,,,,,,,,pending
+SMTA_R-2,1,16,North Karachi,Korangi Crossing,,,,,,,,pending
+SMTA_R-3,1,14,North Karachi,Nasir Jump,,,,,,,,pending
+SMTA_R-9,1,19,Gulshan-e-Hadeed,Tower,,,,,,,,pending
+SMTA_R-10,1,16,Numaish,Ibrahim Hyderi,,,,,,,,pending
+SMTA_R-4,1,15,North Karachi,Kemari,,,,,,,,pending
+SMTA_R-5,1,10,Surjani,Masroor,,,,,,,,pending
+SMTA_R-6,1,17,Gulshan-e-Bihar Orangi Town,Singer Chowrangi,,,,,,,,pending
+SMTA_R-7,1,11,Mosamiyat,Gulshan-e-Ghazi G7 Stop,,,,,,,,pending
+SMTA_R-8,1,12,Yousuf Goth,Tower,,,,,,,,pending
+SMTA_R-11,1,12,Mera Naka,Ziauddin Hospital,,,,,,,,pending
+SMTA_R-12,1,14,Memon Goth,Sadar Lucky Star,,,,,,,,pending
+SMTA_R-13,1,9,Hawksbay,Tower,,,,,,,,pending
+SMTA_R-14,1,17,Maymar,Tower,,,,,,,,pending
+SMTA_EV-1,1,19,CMH Malir Cantt,Dolmen Mall,,,,,,,,pending
+SMTA_EV-2,1,9,Bahria Town,Malir Halt,,,,,,,,pending
+SMTA_EV-3,1,17,Quaid-e-Azam Square Malir Cantt,Numaish,,,,,,,,pending
+SMTA_EV-4,1,11,Bahria Town,Ayesha Manzil,,,,,,,,pending
+SMTA_EV-5,1,11,DHA City,Sorab Goth,,,,,,,,pending
+SMTA_DD01,1,14,Model Colony,Tower,,,,,,,,pending
+RQ_A-3,1,26,New Sabzi Mandi,Dockyard,,,,,,,,pending
+RQ_A-25,1,23,Abdullah Gabol Goth,Yousaf Goth,,,,,,,,pending
+RQ_C-1,1,27,Sadar,Abdullah Goth,,,,,,,,pending
+RQ_D-1,1,28,Gulshan Hadeed,Baldia,,,,,,,,pending
+RQ_D-7,1,24,Landhi Majeed Colony 2,New Sabzi Mandi,,,,,,,,pending
+RQ_D-11,1,35,Qayoomabad,Itihad Town,,,,,,,,pending
+RQ_F-11,1,38,Bhens Colony,Chungi Stop,,,,,,,,pending
+RQ_G-3,1,30,Sachal Goth,Muhajir Camp 8½,,,,,,,,pending
+RQ_G-7,1,25,Gulshan Ghazi,Madras Chowk,,,,,,,,pending
+RQ_G-11,1,31,Yousaf Goth,Kiran Hospital,,,,,,,,pending
+RQ_G-17,1,22,Mwach Goth,Gul City,,,,,,,,pending
+RQ_G-19,1,26,Chungi Stop,Madras Chowk,,,,,,,,pending
+RQ_G-27,1,25,Safoora Chorangi,Hub River Road,,,,,,,,pending
+RQ_H,1,19,Lee Market,Ibrahim Haidri,,,,,,,,pending
+RQ_N-4,1,29,Islam Nagar Orangi,Mehran Town,,,,,,,,pending
+RQ_N-5,1,24,Naval Colony,Bilal Colony,,,,,,,,pending
+RQ_SL,1,16,Saddar,Landhi 89,,,,,,,,pending
+RQ_W-11,1,29,Ahsanabad,Keamari,,,,,,,,pending
+RQ_W-18,1,23,Baba Mor,Rehri Goth,,,,,,,,pending
+RQ_W-22,1,32,Chungi Stop,Double Road Korangi 2½,,,,,,,,pending
+RQ_W-25,1,25,Khameso Goth,Itihad Town,,,,,,,,pending
+RQ_W-55,1,23,Khaibarabad,New Lyari,,,,,,,,pending
+RQ_X-8,1,37,Itihad Town,Rohri Goth,,,,,,,,pending
+RQ_X-10,1,20,Itihad Town,Misri Shah,,,,,,,,pending
+RQ_X-23,1,24,Fareed Colony,Hashim Goth,,,,,,,,pending
+RQ_Z-2,1,16,Gulshan Ghazi,Khayaban-e-Shaheed,,,,,,,,pending
+RQ_Z-18,1,28,Fareed Colony,Itihad Town,,,,,,,,pending
+RQ_16,1,20,Sadar,Bhens Colony 9,,,,,,,,pending
+RQ_Marwat,1,48,Hawksbay Beach,Shireen Jinnah Colony,,,,,,,,pending
+RQ_Bilal,1,27,Itihad Town,BMDF Colony,,,,,,,,pending
+RQ_Gulistan,1,21,Bhitayabad,Sultan Masjid,,,,,,,,pending
+RQ_Ilyas,1,21,Landhi 1,Itihad Town,,,,,,,,pending
+RQ_Masood,1,21,Bhains Colony,Khuda Ki Basti,,,,,,,,pending
+RQ_Khan,1,25,Abdullah Chowk,Abdullah Shah Ghazi,,,,,,,,pending
+RQ_Mashriq,1,22,Muzafarabad Colony,Itihad Town,,,,,,,,pending
+RQ_Muslim,1,20,Steel Town,Shereen Jinnah Colony,,,,,,,,pending
+RQ_New Afridi,1,30,Bhains Colony,Gulshan-e-Ghazi,,,,,,,,pending
+RQ_Super Hasanzai,1,22,New Sabzi Mandi,Shereen Jinnah Colony,,,,,,,,pending
+RQ_7 Star,1,20,Orangi Zahoor Chowk 11½,Khokhrapar,,,,,,,,pending
+RQ_Sheraz,1,29,Malir Cantt,Musharaf Colony,,,,,,,,pending
+RQ_MashAllah,1,21,Hijrat Colony,Khairabad,,,,,,,,pending
+RQ_Abdullah,1,38,Itihad Town,Qazafi Town,,,,,,,,pending
+RQ_AL-Qadri,1,17,Khokhrapar,Hawksbay,,,,,,,,pending
+RQ_Rind,1,2,Lee Market,Hub Chowki,,,,,,,,pending
+RQ_9-C,1,24,Malir Cantt,Ziauddin Hospital,,,,,,,,pending
+RQ_4-L,1,15,Maymar Complex,Bolton Market,,,,,,,,pending
+RQ_4-Q,1,12,Gulzaar-e-Hijri,Bolton Market,,,,,,,,pending
+RQ_7-C,1,23,Bufferzone Gulzar-e-Madina Masjid,Dockyard,,,,,,,,pending
+RQ_11-C,1,22,Azam Basti,Saadi Town,,,,,,,,pending
+RQ_20,1,25,Baldia Town Sector 9-E,Shereen Jinnah Colony,,,,,,,,pending
+RQ_51 (Thatta),1,32,Thatta City,Lee Market,,,,,,,,pending
+RQ_55,1,17,Memon Goth,Lee Market,,,,,,,,pending
+RQ_R-1,1,22,Khokhrapar,Dockyard,,,,,,,,pending
+RQ_R-2,1,15,Power House,Indus Hospital,,,,,,,,pending
+RQ_R-3,1,19,Power House,Nasir Jump,,,,,,,,pending
+RQ_R-4,1,21,Power House,Keemari,,,,,,,,pending
+RQ_R-8,1,9,Yousaf Goth,Tower,,,,,,,,pending
+RQ_R-9,1,35,Gulshan-e-Hadeed,Tower,,,,,,,,pending
+RQ_R-10,1,17,Numaish Chorangi,Ibrahim Hyderi,,,,,,,,pending
+RQ_R-11,1,16,Miran Nakka,Shereen Jinnah Colony,,,,,,,,pending
+RQ_R-12,1,25,Naddi Kinara,Lucky Star Saddar,,,,,,,,pending
+RQ_R-13,1,7,Hawksbay,Tower,,,,,,,,pending
+RQ_R-14,1,15,Maymar Extension,Tower,,,,,,,,pending
+RQ_EV-1,1,18,CMH Malir Cantt,Dolmen Mall Clifton,,,,,,,,pending
+RQ_EV-2,1,10,Bahria Town,Malir Halt,,,,,,,,pending
+RQ_EV-3,1,19,Malir Cantt Check Post 5,Numaish,,,,,,,,pending
+RQ_EV-4,1,9,Bahria Town,Ayesha Manzil,,,,,,,,pending
+RQ_EV-5,1,8,DHA City,Sohrab Goth,,,,,,,,pending
+RQ_Green Line,1,21,Abdullah Chowk Station,Patel Para (Guru Mandir) Station,,,,,,,,pending
+RQ_Orange Line,1,10,Orangi Town Headquarter Terminal,Nagan Chorangi Station,,,,,,,,pending
+RQ_P-1,1,23,Khokhrapar,Dockyard,,,,,,,,pending
+RQ_P-2,1,16,Power House,Korangi Crossing,,,,,,,,pending
+RQ_P-3,1,19,Power House,Nasir Jump,,,,,,,,pending
+RQ_P-9,1,35,Gulshan-e-Hadeed,Tower,,,,,,,,pending
+RQ_P-10,1,17,Numaish Chorangi,Ibrahim Hyderi,,,,,,,,pending
+RQ_DD01,1,17,Model Colony,Tower,,,,,,,,pending
+RK_rick786,1,7,NIPA,Parking Plaza Saddar,,,,,,,,pending
+RK_rickA18,1,24,Malir 15,Aman Chowk Mangopir,,,,,,,,pending
+RK_rickGM,1,23,Malir 15,Sir Syed University,,,,,,,,pending
+RK_rickK18,1,22,Korangi 5,Aman Chowk Mangopir,,,,,,,,pending
+RK_rickM7,1,9,NIPA,Qayyumabad,,,,,,,,pending
+RK_rickMashallah,1,11,Safoora,Millennium Mall,,,,,,,,pending
+RK_rickRS,1,8,Al Jadeed Center Johar,Millennium Mall,,,,,,,,pending

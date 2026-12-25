@@ -1,0 +1,8 @@
+﻿route_id,mode,origin,destination,min_pkr,max_pkr,publication_date,evidence,source,current_status,ready_for_routing
+,Private bus,Orangi,Jama Bus Stop,90,100,2026-07-07,passenger_report,https://www.dawn.com/news/2013486,unverified,no
+,Bus,Dawood Chowrangi,Qayyumabad,60,70,2026-07-07,usual_reported,https://www.dawn.com/news/2013486,unverified,no
+,Bus,Dawood Chowrangi,Qayyumabad,100,100,2026-07-07,disputed_single_ticket,https://www.dawn.com/news/2013486,unverified,no
+DD01,Double decker,Malir,Shahrah-e-Faisal,80,120,2025-12-31,launch_range,https://propakistani.pk/2025/12/31/karachi-double-decker-bus-service-fares-announced/,unverified,no
+R-9,PBS,Gulshan-e-Hadeed,Tower,,100,2022-10-17,historical_max,https://propakistani.pk/2022/10/17/karachi-peoples-bus-service-fares-increased-by-100/,unverified,no
+,Coach,,,,50,2019-07-18,historical_max,https://propakistani.pk/2019/07/18/transport-mafia-illegally-increases-fares-in-karachi-by-up-to-100/,unverified,no
+,Mini Bus,,,,45,2019-07-18,historical_max,https://propakistani.pk/2019/07/18/transport-mafia-illegally-increases-fares-in-karachi-by-up-to-100/,unverified,no

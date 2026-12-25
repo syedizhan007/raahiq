@@ -1,0 +1,3 @@
+# Budget aur recovery
+Rider current stop, destination, total cash, paid amount aur reserve deta hai. Available PKR = total minus paid minus reserve. Negative balance par search rok do. Direct ya do transfers tak ka option forward sequence mein dikhao. Same-name interchange tentative hai. Unavailable service ke tamam source variants hatao.
+Har boarding ka kiraya ek baar lagao. Exact direction aur stop pair ka recent reviewed fare ya rider ka apna quote istemal karo. Missing price ko unknown rakho. High total available cash se zyada ho to risk ya shortfall dikhao. Kisi route ko operational certify mat karo.

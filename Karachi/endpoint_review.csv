@@ -1,0 +1,13 @@
+﻿route_id,smta_from,smta_to,community_from,community_to,action
+R-1,Khokharapar 04,Dockyard,Khokhrapar,Dockyard,compare names and service extent
+R-2,North Karachi,Korangi Crossing,Power House,Indus Hospital,compare names and service extent
+R-3,North Karachi,Nasir Jump,Power House,Nasir Jump,compare names and service extent
+R-4,North Karachi,Kemari,Power House,Keemari,compare names and service extent
+R-8,Yousuf Goth,Tower,Yousaf Goth,Tower,compare names and service extent
+R-10,Numaish,Ibrahim Hyderi,Numaish Chorangi,Ibrahim Hyderi,compare names and service extent
+R-11,Mera Naka,Ziauddin Hospital,Miran Nakka,Shereen Jinnah Colony,compare names and service extent
+R-12,Memon Goth,Sadar Lucky Star,Naddi Kinara,Lucky Star Saddar,compare names and service extent
+R-14,Maymar,Tower,Maymar Extension,Tower,compare names and service extent
+EV-1,CMH Malir Cantt,Dolmen Mall,CMH Malir Cantt,Dolmen Mall Clifton,compare names and service extent
+EV-3,Quaid-e-Azam Square Malir Cantt,Numaish,Malir Cantt Check Post 5,Numaish,compare names and service extent
+EV-5,DHA City,Sorab Goth,DHA City,Sohrab Goth,compare names and service extent

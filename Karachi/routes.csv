@@ -1,0 +1,104 @@
+﻿record_id,route_id,mode,origin,destination,point_count,route_status,source
+SMTA_R-1,R-1,SMTA corridor,Khokharapar 04,Dockyard,17,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-2,R-2,SMTA corridor,North Karachi,Korangi Crossing,16,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-3,R-3,SMTA corridor,North Karachi,Nasir Jump,14,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-9,R-9,SMTA corridor,Gulshan-e-Hadeed,Tower,19,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-10,R-10,SMTA corridor,Numaish,Ibrahim Hyderi,16,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-4,R-4,SMTA corridor,North Karachi,Kemari,15,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-5,R-5,SMTA corridor,Surjani,Masroor,10,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-6,R-6,SMTA corridor,Gulshan-e-Bihar Orangi Town,Singer Chowrangi,17,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-7,R-7,SMTA corridor,Mosamiyat,Gulshan-e-Ghazi,11,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-8,R-8,SMTA corridor,Yousuf Goth,Tower,12,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-11,R-11,SMTA corridor,Mera Naka,Ziauddin Hospital,12,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-12,R-12,SMTA corridor,Memon Goth,Sadar Lucky Star,14,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-13,R-13,SMTA corridor,Hawksbay,Tower,9,official_listing_only,https://smta.gos.pk/route-map
+SMTA_R-14,R-14,SMTA corridor,Maymar,Tower,17,official_listing_only,https://smta.gos.pk/route-map
+SMTA_EV-1,EV-1,SMTA corridor,CMH Malir Cantt,Dolmen Mall,19,official_listing_only,https://smta.gos.pk/route-map
+SMTA_EV-2,EV-2,SMTA corridor,Bahria Town,Malir Halt,9,official_listing_only,https://smta.gos.pk/route-map
+SMTA_EV-3,EV-3,SMTA corridor,Quaid-e-Azam Square Malir Cantt,Numaish,17,official_listing_only,https://smta.gos.pk/route-map
+SMTA_EV-4,EV-4,SMTA corridor,Bahria Town,Ayesha Manzil,11,official_listing_only,https://smta.gos.pk/route-map
+SMTA_EV-5,EV-5,SMTA corridor,DHA City,Sorab Goth,11,official_listing_only,https://smta.gos.pk/route-map
+SMTA_DD01,DD01,SMTA corridor,Model Colony,Tower,14,official_listing_only,https://smta.gos.pk/route-map
+RQ_A-3,A-3,Mini Bus,New Sabzi Mandi,Dockyard,26,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_A-25,A-25,Mini Bus,Abdullah Gabol Goth,Yousaf Goth,23,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_C-1,C-1,Mini Bus,Sadar,Abdullah Goth,27,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_D-1,D-1,Mini Bus,Gulshan Hadeed,Baldia,28,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_D-7,D-7,Mini Bus,Landhi Majeed Colony 2,New Sabzi Mandi,24,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_D-11,D-11,Mini Bus,Qayoomabad,Itihad Town,35,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_F-11,F-11,Mini Bus,Bhens Colony,Chungi Stop,38,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_G-3,G-3,Mini Bus,Sachal Goth,Muhajir Camp 8½,30,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_G-7,G-7,Mini Bus,Gulshan Ghazi,Madras Chowk,25,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_G-11,G-11,Mini Bus,Yousaf Goth,Kiran Hospital,31,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_G-17,G-17,Mini Bus,Mwach Goth,Gul City,22,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_G-19,G-19,Mini Bus,Chungi Stop,Madras Chowk,26,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_G-27,G-27,Mini Bus,Safoora Chorangi,Hub River Road,25,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_H,H,Mini Bus,Lee Market,Ibrahim Haidri,19,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_N-4,N-4,Mini Bus,Islam Nagar Orangi,Mehran Town,29,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_N-5,N-5,Mini Bus,Naval Colony,Bilal Colony,24,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_SL,SL,Mini Bus,Saddar,Landhi 89,16,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_W-11,W-11,Mini Bus,Ahsanabad,Keamari,29,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_W-18,W-18,Mini Bus,Baba Mor,Rehri Goth,23,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_W-22,W-22,Mini Bus,Chungi Stop,Double Road Korangi 2½,32,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_W-25,W-25,Mini Bus,Khameso Goth,Itihad Town,25,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_W-55,W-55,Mini Bus,Khaibarabad,New Lyari,23,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_X-8,X-8,Mini Bus,Itihad Town,Rohri Goth,37,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_X-10,X-10,Mini Bus,Itihad Town,Misri Shah,20,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_X-23,X-23,Mini Bus,Fareed Colony,Hashim Goth,24,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Z-2,Z-2,Mini Bus,Gulshan Ghazi,Khayaban-e-Shaheed,16,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Z-18,Z-18,Mini Bus,Fareed Colony,Itihad Town,28,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_16,16,Mini Bus,Sadar,Bhens Colony 9,20,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Marwat,Marwat,Coach,Hawksbay Beach,Shireen Jinnah Colony,48,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Bilal,Bilal,Coach,Itihad Town,BMDF Colony,27,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Gulistan,Gulistan,Coach,Bhitayabad,Sultan Masjid,21,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Ilyas,Ilyas,Coach,Landhi 1,Itihad Town,21,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Masood,Masood,Coach,Bhains Colony,Khuda Ki Basti,21,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Khan,Khan,Coach,Abdullah Chowk,Abdullah Shah Ghazi,25,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Mashriq,Mashriq,Coach,Muzafarabad Colony,Itihad Town,22,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Muslim,Muslim,Coach,Steel Town,Shereen Jinnah Colony,20,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_New Afridi,New Afridi,Coach,Bhains Colony,Gulshan-e-Ghazi,30,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Super Hasanzai,Super Hasanzai,Coach,New Sabzi Mandi,Shereen Jinnah Colony,22,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_7 Star,7 Star,Coach,Orangi Zahoor Chowk 11½,Khokhrapar,20,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Sheraz,Sheraz,Coach,Malir Cantt,Musharaf Colony,29,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_MashAllah,MashAllah,Coach,Hijrat Colony,Khairabad,21,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Abdullah,Abdullah,Coach,Itihad Town,Qazafi Town,38,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_AL-Qadri,AL-Qadri,Coach,Khokhrapar,Hawksbay,17,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Rind,Rind,Coach,Lee Market,Hub Chowki,2,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_9-C,9-C,Other Bus,Malir Cantt,Ziauddin Hospital,24,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_4-L,4-L,Other Bus,Maymar Complex,Bolton Market,15,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_4-Q,4-Q,Other Bus,Gulzaar-e-Hijri,Bolton Market,12,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_7-C,7-C,Other Bus,Bufferzone Gulzar-e-Madina Masjid,Dockyard,23,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_11-C,11-C,Other Bus,Azam Basti,Saadi Town,22,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_20,20,Other Bus,Baldia Town Sector 9-E,Shereen Jinnah Colony,25,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_51 (Thatta),51 (Thatta),Other Bus,Thatta City,Lee Market,32,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_55,55,Other Bus,Memon Goth,Lee Market,17,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-1,R-1,Red Bus,Khokhrapar,Dockyard,22,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-2,R-2,Red Bus,Power House,Indus Hospital,15,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-3,R-3,Red Bus,Power House,Nasir Jump,19,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-4,R-4,Red Bus,Power House,Keemari,21,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-8,R-8,Red Bus,Yousaf Goth,Tower,9,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-9,R-9,Red Bus,Gulshan-e-Hadeed,Tower,35,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-10,R-10,Red Bus,Numaish Chorangi,Ibrahim Hyderi,17,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-11,R-11,Red Bus,Miran Nakka,Shereen Jinnah Colony,16,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-12,R-12,Red Bus,Naddi Kinara,Lucky Star Saddar,25,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-13,R-13,Red Bus,Hawksbay,Tower,7,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_R-14,R-14,Red Bus,Maymar Extension,Tower,15,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_EV-1,EV-1,EV Bus,CMH Malir Cantt,Dolmen Mall Clifton,18,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_EV-2,EV-2,EV Bus,Bahria Town,Malir Halt,10,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_EV-3,EV-3,EV Bus,Malir Cantt Check Post 5,Numaish,19,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_EV-4,EV-4,EV Bus,Bahria Town,Ayesha Manzil,9,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_EV-5,EV-5,EV Bus,DHA City,Sohrab Goth,8,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Green Line,Green Line,BRT,Abdullah Chowk Station,Patel Para (Guru Mandir) Station,21,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_Orange Line,Orange Line,BRT,Orangi Town Headquarter Terminal,Nagan Chorangi Station,10,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_P-1,P-1,Pink Bus,Khokhrapar,Dockyard,23,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_P-2,P-2,Pink Bus,Power House,Korangi Crossing,16,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_P-3,P-3,Pink Bus,Power House,Nasir Jump,19,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_P-9,P-9,Pink Bus,Gulshan-e-Hadeed,Tower,35,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_P-10,P-10,Pink Bus,Numaish Chorangi,Ibrahim Hyderi,17,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RQ_DD01,DD01,Double Decker,Model Colony,Tower,17,unverified_community,https://raw.githubusercontent.com/Ubaidrees/raahiq/main/bus_routes.json
+RK_rick786,Rickshaw 786,rickshaw_type_unknown,NIPA,Parking Plaza Saddar,7,unverified_not_confirmed_qingqi,https://raw.githubusercontent.com/k253007-ad/bus-routes-karachi-web/main/public/data/stops_on_a_route.json
+RK_rickA18,Rickshaw A18,rickshaw_type_unknown,Malir 15,Aman Chowk Mangopir,24,unverified_not_confirmed_qingqi,https://raw.githubusercontent.com/k253007-ad/bus-routes-karachi-web/main/public/data/stops_on_a_route.json
+RK_rickGM,Rickshaw GM,rickshaw_type_unknown,Malir 15,Sir Syed University,23,unverified_not_confirmed_qingqi,https://raw.githubusercontent.com/k253007-ad/bus-routes-karachi-web/main/public/data/stops_on_a_route.json
+RK_rickK18,Rickshaw K18,rickshaw_type_unknown,Korangi 5,Aman Chowk Mangopir,22,unverified_not_confirmed_qingqi,https://raw.githubusercontent.com/k253007-ad/bus-routes-karachi-web/main/public/data/stops_on_a_route.json
+RK_rickM7,Rickshaw M7,rickshaw_type_unknown,NIPA,Qayyumabad,9,unverified_not_confirmed_qingqi,https://raw.githubusercontent.com/k253007-ad/bus-routes-karachi-web/main/public/data/stops_on_a_route.json
+RK_rickMashallah,Rickshaw MashAllah,rickshaw_type_unknown,Safoora,Millennium Mall,11,unverified_not_confirmed_qingqi,https://raw.githubusercontent.com/k253007-ad/bus-routes-karachi-web/main/public/data/stops_on_a_route.json
+RK_rickRS,Rickshaw RS,rickshaw_type_unknown,Al Jadeed Center Johar,Millennium Mall,8,unverified_not_confirmed_qingqi,https://raw.githubusercontent.com/k253007-ad/bus-routes-karachi-web/main/public/data/stops_on_a_route.json

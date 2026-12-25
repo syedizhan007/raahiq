@@ -1,0 +1,185 @@
+﻿stop_name,primary_lat,primary_lon,alternate_lat,alternate_lon,approx_gap_m,comparison,status,alternate_source
+7th Day Hospital,24.8661719,67.0276214,24.8661719,67.02762135272194,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Abdullah College,24.9286962,67.025398,24.856743450000003,66.99166856891782,8683,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Abdullah Gabol Goth,25.0320204,67.124965,25.0320204,67.124965,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Abidabad,24.9263302,66.9775703,24.914389045026113,66.97563901130003,1340,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Agra Taj,24.8714305,66.9784055,24.8714202,66.9826114,425,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Agra Taj Colony,24.8714305,66.9784055,24.8714202,66.9826114,425,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Aisha Manzil,24.9265667,67.065173,24.9268327,67.0690643,394,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Akhtar Colony,24.8373821,67.0738146,24.9037778,66.9757964,12342,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Al-Asif Square,24.9510215,67.0915684,24.9510215,67.0915684,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Ancholi,24.9447754,67.0795328,24.9447754,67.0795328,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Azam Basti,24.8401568,67.0766362,24.8481043,67.0746834,904,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Babar Market,24.8586062,67.0038439,24.8586062,67.0038439,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Badar Chowk,24.9329617,66.9980435,24.93553990916993,66.99279967201232,602,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bahadurabad,24.8823404,67.0674014,24.8823404,67.0674014,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Baldia,24.9187786,66.9613949,24.9187786,66.9613949,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Baloch Colony,24.8324179,67.2457481,24.8324179,67.2457481,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Banaras,24.9425872,67.0089316,25.003128866381104,66.9722896356022,7672,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Baradari,24.9296791,67.080196,24.9296912,67.07995164813929,25,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bhains Colony,24.8240238,67.2629334,24.8240238,67.26293343183906,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bilal Chorangi,24.844202,67.146196,24.84295455,67.14204181808654,442,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bilal Chowrangi,24.844202,67.146196,24.84295455,67.14204181808654,442,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bilal Colony,24.8478476,67.1342808,24.8478476,67.1342808,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bismillah Hotel,24.8664136,67.0228977,24.8977164,67.0335196,3636,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bolton Market,24.8507404,67.0001432,24.8507404,67.0001432,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Bufferzone,24.9622082,67.0695257,24.95525465,67.06701526356116,812,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Cantt Bazar,,,24.9263658,67.2036763,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Cantt Post Office,24.8436842,67.0373955,24.8437136,67.037373,4,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Chiragh Hotel,24.8370005,67.1801744,24.8370005,67.1801744,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+City Court,24.9079054,67.0314207,24.85595405,67.00572025202354,6324,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Civil Hospital,24.8594455,67.0116782,24.8593607,67.0103184704879,138,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Clifton,24.8156229,67.0068472,24.8190552,67.0262397,1995,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Colony Gate,24.8818484,67.0489369,24.88711,67.1501422,10238,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Dak Khana,24.899855,67.2096814,24.900129454889505,67.2094411619994,39,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Darul-Uloom,24.9239262,66.9682396,24.875718,67.1355602,17726,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Daryabad,24.8660561,66.9843377,24.8622485,66.9911979,812,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Dawood Chorangi,24.8503838,67.2071912,24.850002,67.2073053,44,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Dawood Chowrangi,24.8503838,67.2071912,24.850002,67.2073053,44,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Defence,24.8328496,67.0630248,24.8328496,67.0630248,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Dehli Colony,24.8319055,67.0431537,24.8319055,67.0431537,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Disco Bakery,24.929117,67.097339,24.929117,67.097339,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Drigh Road,24.8863153,67.1261891,24.8866864,67.1258404,54,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Drigh Road Station,24.885992,67.1221373,24.8866864,67.1258404,382,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Empress Market,24.8620983,67.0294872,24.8620983,67.0294872,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Fareed Colony,24.937571,66.9819712,24.9335079,66.9816856,452,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Fisheries,24.8053713,67.202061,24.8053713,67.202061,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Frere Hall,24.8475202,67.0330882,24.8475202,67.0330882,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Future Colony,24.8558803,67.2035705,24.8558803,67.2035705,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Garden,24.8682398,67.0202317,24.8786076,67.0238671,1208,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Ghani Chorangi,24.8927028,66.9885369,24.894223,66.9895923,200,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gizri,24.8202404,67.04929,24.8190156,67.0481437,179,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gora Qabristan,24.8552149,67.0503499,24.85521485,67.05034988175103,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gul Ahmed,24.8842788,67.0811297,24.8842788,67.0811297,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gul City,24.9213059,67.025226,24.8809027,67.1817802,16436,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gulbai,24.8753619,66.9664159,24.8765871,66.969813,369,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gulberg,24.9276226,67.068098,24.9325432,67.0705588,600,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gulshan,,,24.9208351,67.0880749,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gulshan Chorangi,24.9200114,67.0948149,24.9246131,67.0912849,623,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gulshan Ghazi,24.9352029,66.9757181,24.9337438,66.9686978,727,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Gulshan-e-Iqbal,,,24.9067294,67.0986573,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Habib Bank Chorangi,24.8637187,67.07368,24.9113326,67.014248,7998,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Hasan Square,24.9007046,67.0725224,24.9007046,67.0725224,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Hashim Goth,24.9397099,67.2449145,24.93970985,67.24491451486588,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Hawksbay,24.8761665,66.9040929,24.900380650000002,66.83992240017471,7016,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Hill Park,24.8835093,67.0770026,24.87043195,67.07135207586946,1560,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+I.I. Chundrigar Road,,,24.849111289703078,67.00125707158749,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+ICI,,,24.9731049,67.0704634104876,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Islam Chowk,24.9276828,66.9677923,24.955202649999997,66.99014406108017,3798,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Islamia College,24.9631947,67.0763773,24.9631947,67.0763773,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Ittehad Town,,,24.9746492,66.9535385,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Jail Chorangi,24.890792,67.061079,24.8848564,67.0565777,800,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Jail Road,24.8843596,67.0569033,24.892780636708952,67.0543393494204,970,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Jama Cloth,24.8584177,67.0140248,24.85878235,67.01448730259767,62,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Jamat Khana,24.9345307,67.0748817,24.91372555,67.10107678433259,3512,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Jamshed Road,24.8895368,67.047306,24.88647098357744,67.05186074432493,572,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Jinnah Hospital,24.8497339,67.0479787,24.85806145,67.12032475437704,7365,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+K Area,24.9110991,67.0649395,24.8398374,67.1659474374093,12909,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+KDA,24.8766639,67.0943155,24.8896835,67.0836475,1803,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Kakri Ground,24.8563007,66.9992906,24.85625375,66.9986855228417,61,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Kala Pul,24.8503816,67.0536257,24.8503816,67.0536257,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Karachi University,24.8787907,67.0475386,24.9437348,67.12062284035505,10318,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Karimabad,24.9193056,67.0592494,24.9195535,67.0556807,361,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Karsaz,24.8869931,67.0890607,24.8778199,67.0989711,1428,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Keamari,24.821889,66.9840531,24.821889,66.9840531,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Khadda Market,24.8133507,67.0492703,24.81348135,67.04995404680363,71,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Khairabad,24.861042,67.0010066,24.8507088,67.0185501,2111,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Kharadar,24.8500499,66.9943642,24.8511574,66.9949796,138,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Khayaban-e-Shamsheer,24.8022591,67.0373139,24.817541694440138,67.051989039258,2253,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Khokhrapar,24.9040971,67.211932,24.9040971,67.211932,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Khyber Chowk,24.9653497,66.9594937,24.9653497,66.9594937,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Kiran Hospital,24.9470857,67.1449134,24.9470857,67.1449134,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Korangi,24.8169725,67.1016839,24.8206928,67.1403735,3929,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Korangi Crossing,24.8203204,67.1031734,24.8170248,67.1079526,606,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Korangi Industrial Area,24.8285823,67.1118299,24.8458157,67.1355011565519,3062,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Korangi No.6,24.8243476,67.1187037,24.8206928,67.1403735,2226,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Labour Square,24.9043422,66.9835094,24.9043422,66.9835094,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Lal Kothi,24.9069549,67.0587394,24.8621502,67.0690638,5081,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Lalabad,24.824186,67.2091981,24.824186,67.2091981,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Landhi,24.8528778,67.2098204,24.8351918,67.1774095,3817,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Landhi 89,24.8413645,67.1817482,24.8467651,67.2059137,2513,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Lasbela,24.8858107,67.032284,24.8858107,67.032284,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Light House,24.8523937,67.0064404,24.79396975,66.97757514979126,7110,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Lucky Star,24.8986439,66.9743831,24.8380156,67.1729025,21150,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+MA Jinnah Road,24.8611698,67.0190285,24.874898341040538,67.03698423858656,2369,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+MT Khan Road,24.8420847,67.0102864,24.843102446986123,67.01436047764588,427,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Malir 15,24.8813461,67.1902072,24.8790242,67.1882644,324,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Malir Cantt,24.9519357,67.2262313,24.933711600000002,67.18285633330638,4825,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Malir Halt,24.8782815,67.1776464,24.884529,67.1745126,762,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Malir Mandir,24.8754713,67.1933307,24.8754713,67.1933307,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Manghopir,24.8767249,67.0233099,24.9956895,67.0311233,13229,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Mansehra Colony,24.8895992,66.984242,24.8574063,67.1871262,20801,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Manzoor Colony,24.8502545,67.0884543,24.8512564,67.0889118,120,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Maskan,24.8754377,67.0322799,24.9385129,67.10146,9891,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Mauripur Road,24.876573,66.9639223,24.86752984207064,66.94150741955515,2476,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Mehran Hotel,24.8518703,67.0337149,24.8518703,67.0337149,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Metro,24.9475184,67.1038163,24.8877573,67.15211010548651,8234,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Moach Goth,,,24.927875524935477,66.94908337832237,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Model Colony,24.90458,67.1874,24.9068326,67.1894182,323,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Model Village,24.7942064,67.1206288,24.8911762,67.2047253,13711,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Mominabad,24.9320284,66.9860273,24.9304645,66.9917469,603,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Nagan Chorangi,24.9658566,67.0666415,24.9650421,67.0668664,93,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Nasir Colony,24.8225171,67.1276908,24.8280161,67.1272374,612,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Nata Khan,,,24.8835251,67.1365798,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+National Stadium,24.8928039,67.082938,24.8952212,67.08167248410123,297,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Naval Colony,24.9442084,66.9338296,24.9467025,66.9382883,529,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+New Karachi,,,24.9725357,67.0669523,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+New Town,24.9219063,67.0253825,24.9948533,67.0642997,9001,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+New Town Police Station,24.8888121,67.0604742,24.8888121,67.0604742,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+No.10,24.9388874,67.0434365,24.8546842,67.0207055,9624,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+No.4,24.9093394,67.0714041,24.8546842,67.0207055,7939,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+North Karachi,,,24.9400466,67.0420437,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Numaish,24.8730633,67.0364261,24.8720773,67.0341289,257,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Nursery,24.8719317,67.078799,24.8641971,67.208946,13173,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Nusrat Bhutto Colony,24.9624416,67.047952,24.9624416,67.047952,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Orangi Town,,,24.9461056,67.0128813,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+PIB Colony,24.8974055,67.0569534,24.897303,67.0564647,51,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+PIDC,24.846516,67.0248435,24.8462181,67.02493393314074,34,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Pahar Ganj,24.941144,67.0272792,24.941144,67.0272792,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Paposh Nagar,,,24.92435225,67.01990574659017,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Patel Para,24.885394,67.0345126,24.8850313,67.0373183,286,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Petrol Pump,24.9245066,66.9694446,24.8545037,67.0390337,10477,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Petrol Pump Chorangi,24.8613667,67.0181549,24.9285936,67.1140333,12225,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Pipri,24.8579116,67.3122946,24.8579116,67.3122946169724,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Police Station,24.982393,66.9932157,24.923289,67.1474984,16907,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Power House,24.9871996,67.0651589,24.951044571055284,67.07506849512264,4136,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Punjab Colony,24.8318846,67.0401417,24.830218950000003,67.04660721146612,679,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Qayyumabad,,,24.829419,67.080768,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Qazafi Town,24.849501,67.225506,24.849501,67.225506,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Quaidabad,24.8732796,67.0436234,24.8551282,67.2117445,17099,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Rasheedabad,24.9092267,66.9772739,24.9046171,66.9718418,750,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Regent Plaza,24.8547761,67.0398156,24.85486925,67.04018549716828,39,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Saba Cinema,24.9867486,67.0857887,24.98674855,67.08578867258339,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sabzi Mandi,24.860696,67.0005244,24.998375799999998,67.15778037602576,22041,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sachal Goth,24.9533699,67.1316629,24.9506569,67.1288595,413,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sadar,24.8641306,67.0168049,24.858429,67.0243372,990,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Safari Park,24.9205008,67.1114464,24.92050075,67.11144637536476,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Safoora Goth,24.9392946,67.1561264,24.9392946,67.1561264,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sakhi Hasan,24.957175,67.0543476,24.9557798,67.0547588,160,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Saudabad,24.9010045,67.2033252,24.9010045,67.2033252,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Saudi Embassy,24.8167137,67.051722,24.8167137,67.051722,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Scout Colony,24.9428021,67.0988568,24.942802056962098,67.09885679390986,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sea View,24.8252664,67.0427374,24.7909724,67.0426313,3807,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Shah Faisal Colony,24.9149461,66.9727647,24.8810955,67.145214,17818,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Shaheen Complex,24.8508147,67.0195102,24.850814749999998,67.01951015110221,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sher Shah,24.888252,66.9835059,24.8848987,66.9975502,1466,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Shershah,24.8891407,66.9852962,24.8848987,66.9975502,1324,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Singer Chorangi,24.847085,67.15963,24.8507452,67.18129307694406,2225,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Singer Chowrangi,24.847085,67.15963,24.8507452,67.18129307694406,2225,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Site Police Station,24.9068299,66.9968733,24.8834748,66.9751511,3396,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Social Security Hospital,24.9479138,67.0059951,24.9479138,67.0059951,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sohrab Goth,24.9505443,67.0897399,24.9505443,67.0897399,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Star Gate,24.8872762,67.1559075,24.8870129,67.1557701,32,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Steel Town,24.8904062,66.9937569,24.8691966,67.3381208,34860,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sultan Masjid,24.8109122,67.0583186,24.845776549999997,67.07135915084591,4088,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sultanabad,24.8926416,67.0331514,24.9866519,67.0335972,10435,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Sun Set Boulevard,24.9032118,67.069147,24.83202342194431,67.06147388807618,7940,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Surjani,,,25.0332889,67.0610676,,alternate_only,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Tanki,24.9145602,67.0454547,24.8982949,67.01793465994993,3314,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Tariq Road,24.8666858,67.0548706,24.868040399999998,67.05753865,309,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Teen Talwar,24.8335775,67.0335694,24.8338179,67.033666,28,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Tower,24.8681658,67.0842753,24.8487556,66.9966678,9107,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+University,24.9125157,67.0919756,24.8787907,67.04753855428774,5844,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Urdu College,24.9130813,67.0912676,24.9130813,67.0912676,0,within_250m,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Valika,24.9023977,67.0433515,24.903306487130582,66.99198964408545,5189,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
+Water Pump,24.9152125,66.9764298,24.874899,67.1673,19790,disagreement,unverified,https://raw.githubusercontent.com/shaheerhussain05/Karachi-Bus-Routes-Finder/main/location_coords.json
