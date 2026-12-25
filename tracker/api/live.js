@@ -23,7 +23,18 @@ function processFeed(d,code,dir,id,now){
  buses.sort((a,b)=>(a.position>0)-(b.position>0)||Math.abs(a.position)-Math.abs(b.position))
  const times=d.arrivals.filter(a=>a.displayRouteCode===code&&String(a.direction)===dir)
  const scheduled=times.find(a=>/^\d\d?:\d\d(:\d\d)?$/.test(a.nextTripArrivalTime))?.nextTripArrivalTime
- return {checked,buses,scheduled:scheduled||null}
+ const offset=Number(stops[target].arrival_offset)
+ const day=86400000,start=Math.floor((now+18000000)/day)*day-18000000
+ const upcoming=[]
+ if(String(stops[target].arrival_offset??'').length&&offset>=0&&offset<18000){
+  for(const t of p.timeTableList||[]){
+   if(!/^([01]\d|2[0-3]):[0-5]\d:[0-5]\d$/.test(t.departureTime))continue
+   const [h,m,s]=t.departureTime.split(':').map(Number)
+   const ts=start+(h*3600+m*60+s+offset)*1000
+   if(ts>=now)upcoming.push(ts)
+  }
+ }
+ return {checked,buses,scheduled:scheduled||null,upcoming:[...new Set(upcoming)].sort((a,b)=>a-b).slice(0,3)}
 }
 module.exports=async(req,res)=>{
  const {code,dir,id}=req.query

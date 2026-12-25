@@ -15,3 +15,8 @@ assert.throws(()=>parse(data,'R2','1','2',now))
 data.coverage.retainedRouteDirections=1
 assert.throws(run)
 console.log('GPS fixture tests passed')
+const early=Date.parse('2026-12-25T05:30:00+05:00')
+const timed={...data,checkedAt:new Date(early).toISOString(),coverage:{freshRouteDirections:2},buses:[],routePaths:[{...p,timeTableList:[{departureTime:'06:00:00'}],busStopList:[{stopId:'2',arrival_offset:'2012'}]}]}
+assert.deepEqual(parse(timed,'R2','0','2',early).upcoming,[Date.parse('2026-12-25T06:33:32+05:00')])
+timed.routePaths[0].busStopList[0].arrival_offset=''
+assert.deepEqual(parse(timed,'R2','0','2',early).upcoming,[])
