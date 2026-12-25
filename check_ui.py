@@ -7,6 +7,16 @@ def widget(group,prefix):
 def run():
     app.run()
     assert not app.exception,[x.message for x in app.exception]
+assert not app.tabs and len(app.selectbox)==2
+app.selectbox[0].select("NIPA")
+app.selectbox[1].select("Johar")
+run()
+app.button[0].click()
+run()
+assert any("R-2" in x.value for x in app.subheader)
+assert any("live time" in x.value for x in app.caption)
+widget("button","Mazeed").click()
+run()
 assert len(app.tabs)==6
 widget('number_input','Kharch').set_value(60)
 widget('number_input','Bacha').set_value(20)

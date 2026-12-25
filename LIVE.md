@@ -1,0 +1,13 @@
+# Karachi live arrivals
+The first screen uses app.py. More options opens advanced.py. The search follows the listed direction, using direct trips or one change. Static GTFS times are blank. No built-in Karachi operator feed was verified. Neither schedules nor simulated positions are used.
+
+## Reports
+A rider can report a bus at the selected boarding stop. Reports are unverified. Only the newest observation at that stop or earlier on the same source variant appears for five minutes. Observations never generate countdowns. The screen polls every 20 seconds. Storage uses FARE_DATABASE_URL (PostgreSQL) or local pending.sqlite3. SQLite data may disappear on Cloud restarts. Reports contain only route key, stop sequence and server time. No identity or rider GPS is collected. This pilot has no independent verification or abuse protection.
+
+## Operator configuration
+Set BUS_FEED_URL in Streamlit secrets to a trusted HTTPS JSON endpoint. Optional BUS_FEED_TOKEN goes in the Authorization Bearer header. Keep both out of Git. The operator or adapter must supply a JSON array with one prediction per approaching vehicle and boarding stop.
+- record_id matches Karachi/Karachi_RaahiQ.csv including source and direction.
+- stop_seq is the target boarding sequence and last_seq is the last served sequence, both 1-based integers on that same record.
+- timestamp is the vehicle observation time and arrival is predicted arrival at stop_seq. Use integer Unix seconds UTC.
+- lat and lon are GPS numbers in decimal degrees.
+The endpoint must map vehicle trips to the exact local sequence. This is a JSON contract, not direct GTFS-RT protobuf support. Refresh cache is 15 seconds. Predictions expire at 90 seconds of observation age, with a maximum two-hour horizon. Device clock is not used. Invalid or absent feeds leave the time unknown.
